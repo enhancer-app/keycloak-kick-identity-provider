@@ -6,7 +6,7 @@ keycloak = "26.5.2"
 # Provided at runtime by Keycloak. Versions here only need to be API-compatible
 # with what the target Keycloak distribution ships; nothing below is bundled.
 jakartaWsRs = "4.0.0"
-jackson = "2.22.1"
+jackson = "2.23.1"
 jbossLogging = "3.6.3.Final"
 httpclient = "4.5.14"
 
